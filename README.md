@@ -122,10 +122,6 @@
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shanmukhasai250&theme=tokyonight" alt="Top Languages" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Shanmukhasai250&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Shanmukhasai250&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8" alt="GitHub Streak" />
