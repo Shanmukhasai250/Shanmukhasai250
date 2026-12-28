@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=K.%20Shanmukha%20Sai&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Analyst%20%7C%20Analytics%20%26%20Data%20Engineering&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Header Banner" />
+<h1>K. Shanmukha Sai</h1>
+<p><strong>Data Analyst &nbsp;|&nbsp; Analytics &amp; Data Engineering</strong></p>
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/Shanmukhasai250">
@@ -12,8 +12,8 @@
 
 <!-- Profile & Contact Badges -->
 <p>
-  <a href="mailto:122411510222@apollouniversity.edu.in">
-    <img src="https://img.shields.io/badge/Email-122411510222%40apollouniversity.edu.in-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:shanmukhasai250@gmail.com">
+    <img src="https://img.shields.io/badge/Email-shanmukhasai250%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Shanmukhasai250">
     <img src="https://img.shields.io/badge/GitHub-Shanmukhasai250-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -23,6 +23,7 @@
 </p>
 
 </div>
+
 
 ---
 
